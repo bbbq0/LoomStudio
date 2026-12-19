@@ -1,0 +1,5 @@
+// Resource IDs match readSource in renderer.h.
+101 RCDATA "shaders\\cloth.vert"
+102 RCDATA "shaders\\cloth.frag"
+103 RCDATA "shaders\\scatter.glsl"
+104 RCDATA "shaders\\photo.comp"

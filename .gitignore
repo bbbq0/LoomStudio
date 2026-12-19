@@ -1,0 +1,28 @@
+# Compiled files and local validation outputs
+/build/
+/bin/
+/obj/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.res
+*.exe.manifest
+*.log
+*.user
+.vs/
+.vscode/
+.claude/
+
+# Local production files, reference material and work notes
+/intro/
+/reference/
+/comparison.html
+/swatches.html
+/CONTENTS.md
+
+# Shader aliases for older, unbundled local executables
+/cloth.vert
+/cloth.frag
+/scatter.glsl
+/photo.comp
