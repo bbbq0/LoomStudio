@@ -9,8 +9,8 @@ Zoom in with **Photo** to trace light through individual cotton fibers.
 The same executable runs the real-time OpenGL preview, CPU ray tracer and
 optional GPU compute renderer.
 
-[Download the Windows x64 app](https://github.com/dchneric/LoomStudio/releases/latest/download/LoomStudio.exe) ·
-[Watch the narrated introduction (MP4, 1 min 49 s)](https://github.com/dchneric/LoomStudio/releases/latest/download/Loom-Studio-narrated-share.mp4) ·
+[Download the Windows x64 app](https://github.com/bbbq0/LoomStudio/releases/latest/download/LoomStudio.exe) ·
+[Watch the narrated introduction (MP4, 1 min 49 s)](https://github.com/bbbq0/LoomStudio/releases/latest/download/Loom-Studio-narrated-share.mp4) ·
 [Browse the editable examples](examples/)
 
 ## Gallery
