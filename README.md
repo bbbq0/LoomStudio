@@ -10,8 +10,9 @@ The same executable runs the real-time OpenGL preview, CPU ray tracer and
 optional GPU compute renderer.
 
 [Download the Windows x64 app](https://github.com/bbbq0/LoomStudio/releases/latest/download/LoomStudio.exe) ·
-[Watch the narrated introduction (MP4, 1 min 49 s)](https://github.com/bbbq0/LoomStudio/releases/latest/download/Loom-Studio-narrated-share.mp4) ·
 [Browse the editable examples](examples/)
+
+**Narrated introduction** (1 min 49 s) · [Full HD, 1080p, 174 MB](https://github.com/bbbq0/LoomStudio/releases/download/v1.0.0/Loom-Studio-narrated.mp4) · [Phone copy, 720p, 29 MB](https://github.com/bbbq0/LoomStudio/releases/download/v1.0.0/Loom-Studio-narrated-share.mp4)
 
 ## Gallery
 
